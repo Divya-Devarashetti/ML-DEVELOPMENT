@@ -137,4 +137,6 @@ The program displays:
 
 ## Author
 
+Divya Devarashetti
+
 Student Marks Prediction using Python and Machine Learning.
