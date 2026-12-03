@@ -25,7 +25,7 @@ The model is trained using a sample dataset and predicts marks for new study-hou
 - Matplotlib
 - Scikit-learn
 - Linear Regression
-- VS Code
+- Jupiter Notebook
 
 ## Project Structure
 
